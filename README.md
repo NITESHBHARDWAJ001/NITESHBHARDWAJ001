@@ -1,8 +1,8 @@
 <div align="center">
 
-<a href="https://portfolio-git-main-nitesh-sharmas-projects-3b96572d.vercel.app/"><img src="assets/banner.svg" alt="Nitesh Sharma, The Full-Stack Sessions, Edition 2026" width="100%"></a>
+<a href="https://nitesh-sharma-five.vercel.app/"><img src="assets/banner.svg" alt="Nitesh Sharma, The Full-Stack Sessions, Edition 2026" width="100%"></a>
 
-<a href="https://portfolio-git-main-nitesh-sharmas-projects-3b96572d.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2EE6D6?style=for-the-badge&logo=vercel&logoColor=0d1117&labelColor=0d1117" alt="Portfolio"></a>
+<a href="https://nitesh-sharma-five.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2EE6D6?style=for-the-badge&logo=vercel&logoColor=0d1117&labelColor=0d1117" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/nitesh-sharma-5b4115306"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:niteshsharmans775@gmail.com"><img src="https://img.shields.io/badge/Email-FF6B6B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://forms.gle/ew34HM4nH6JdGeHv6"><img src="https://img.shields.io/badge/Project_enquiry-A78BFA?style=for-the-badge&logo=googleforms&logoColor=white" alt="Project enquiry form"></a>
@@ -108,7 +108,7 @@ Open to **full-time roles** and **freelance projects**, especially event, hiring
 
 <a href="mailto:niteshsharmans775@gmail.com"><img src="https://img.shields.io/badge/niteshsharmans775%40gmail.com-FF6B6B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://www.linkedin.com/in/nitesh-sharma-5b4115306"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://portfolio-git-main-nitesh-sharmas-projects-3b96572d.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2EE6D6?style=for-the-badge&logo=vercel&logoColor=0d1117&labelColor=0d1117" alt="Portfolio"></a>
+<a href="https://nitesh-sharma-five.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2EE6D6?style=for-the-badge&logo=vercel&logoColor=0d1117&labelColor=0d1117" alt="Portfolio"></a>
 
 <img src="assets/footer.svg" alt="See you at the next edition" width="100%">
 
