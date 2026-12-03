@@ -95,8 +95,21 @@ I start with a messy real-world process (a college running a hackathon on WhatsA
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=NITESHBHARDWAJ001&show_icons=true&count_private=true&hide_border=false&bg_color=0D1117&border_color=30363D&title_color=2EE6D6&icon_color=FF6B6B&text_color=E6EDF3&ring_color=2EE6D6" width="49%" alt="GitHub stats">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NITESHBHARDWAJ001&layout=compact&hide_border=false&bg_color=0D1117&border_color=30363D&title_color=2EE6D6&text_color=E6EDF3" width="49%" alt="Top languages">
+<p align="center">
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=NITESHBHARDWAJ001&show_icons=true&count_private=true&hide_border=false&bg_color=0D1117&border_color=30363D&title_color=2EE6D6&icon_color=FF6B6B&text_color=E6EDF3&ring_color=2EE6D6"
+    width="49%"
+    alt="GitHub Stats"
+  />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=NITESHBHARDWAJ001&layout=compact&hide_border=false&bg_color=0D1117&border_color=30363D&title_color=2EE6D6&text_color=E6EDF3"
+    width="49%"
+    alt="Top Languages"
+  />
+</p>
+
+<!-- <img src="https://github-readme-stats.vercel.app/api?username=NITESHBHARDWAJ001&show_icons=true&count_private=true&hide_border=false&bg_color=0D1117&border_color=30363D&title_color=2EE6D6&icon_color=FF6B6B&text_color=E6EDF3&ring_color=2EE6D6" width="49%" alt="GitHub stats">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NITESHBHARDWAJ001&layout=compact&hide_border=false&bg_color=0D1117&border_color=30363D&title_color=2EE6D6&text_color=E6EDF3" width="49%" alt="Top languages"> -->
 
 </div>
 
